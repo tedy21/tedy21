@@ -3,8 +3,7 @@
 **Full-Stack Engineer · Web, Mobile & AI/ML**
 
 I build end-to-end products, from backend APIs and web apps to cross-platform mobile
-apps and the ML systems behind them. Recent work spans payment SDKs, healthcare
-platforms, time-series anomaly detection, and generative-AI media pipelines.
+apps and the ML systems behind them. Recent work spans fintech APIs, payment SDKs, time-series anomaly detection, and generative-AI media pipelines.
 
 - Currently: Full-Stack Engineer at **Arifpay Financial Technology**
 - Focus: scalable backends, cross-platform apps, and taking ML from prototype to production
@@ -16,12 +15,12 @@ platforms, time-series anomaly detection, and generative-AI media pipelines.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Arifpay Flutter SDK](https://github.com/tedy21/Arifpay_Flutter_sdk) | SDK that lets Flutter apps integrate Arifpay payments | Dart, Flutter |
-| [Anomaly Detection System](https://github.com/tedy21/anomaly-detection-system) | Time-series anomaly detection under drift, few labels, and metric choice | Python |
+| [Birr FX API](https://github.com/tedy21/birr-fx-api) | REST API for Ethiopian Birr exchange rates with JWT auth, API keys, Redis rate limiting, OpenAPI docs | Python, Redis, Docker |
+| Arifpay SDKs: [Flutter](https://github.com/tedy21/Arifpay_Flutter_sdk) · [Kotlin](https://github.com/tedy21/ArifpayKt) · [PHP](https://github.com/tedy21/Arifpay_php_sdk) | Payment-checkout SDKs for Arifpay across mobile and web | Dart, Kotlin, PHP |
+| [Anomaly Detection System](https://github.com/tedy21/anomaly-detection-system) | Time-series anomaly detection under drift, few labels, and metric choice | Python, ML |
 | [Heritage AI Film](https://github.com/tedy21/heritage-ai-film) | Reproducible generative-AI pipeline for Ethiopian heritage short films | Python, GenAI |
-| [Health Care Management System](https://github.com/tedy21/health-care-managment-system) | Hospital platform for patient records, appointments, and billing | Full-stack |
-| [Prep Master](https://github.com/tedy21/prep_master) | IELTS & SAT prep app with college application guides | Dart, Flutter |
-| [Portfolio Platform](https://github.com/tedy21/portfolio-platform) | Personal portfolio and project showcase | TypeScript |
+| [Portfolio Platform](https://github.com/tedy21/portfolio-platform) | Engineering portfolio and case studies, with end-to-end tests and CI | Next.js, TypeScript |
+| [Prep Master](https://github.com/tedy21/prep-master) | IELTS & SAT prep app with college application guides | Flutter |
 
 ### Tech stack
 

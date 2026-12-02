@@ -15,12 +15,12 @@ apps and the ML systems behind them. Recent work spans fintech APIs, payment SDK
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Birr FX API](https://github.com/tedy21/birr-fx-api) | REST API for Ethiopian Birr exchange rates with JWT auth, API keys, Redis rate limiting, OpenAPI docs | Python, Redis, Docker |
+| [Birr FX API](https://github.com/tedy21/birr-fx-api) | REST API for Ethiopian Birr exchange rates, with API keys and rate limiting *(in development)* | FastAPI, PostgreSQL, Redis, Docker |
 | Arifpay SDKs: [Flutter](https://github.com/tedy21/Arifpay_Flutter_sdk) · [Kotlin](https://github.com/tedy21/ArifpayKt) · [PHP](https://github.com/tedy21/Arifpay_php_sdk) | Payment-checkout SDKs for Arifpay across mobile and web | Dart, Kotlin, PHP |
 | [Anomaly Detection System](https://github.com/tedy21/anomaly-detection-system) | Time-series anomaly detection under drift, few labels, and metric choice | Python, ML |
 | [Heritage AI Film](https://github.com/tedy21/heritage-ai-film) | Reproducible generative-AI pipeline for Ethiopian heritage short films | Python, GenAI |
 | [Portfolio Platform](https://github.com/tedy21/portfolio-platform) | Engineering portfolio and case studies, with end-to-end tests and CI | Next.js, TypeScript |
-| [Prep Master](https://github.com/tedy21/prep-master) | IELTS & SAT prep app with college application guides | Flutter |
+| [Prep Master](https://github.com/tedy21/prep-master) | IELTS & SAT prep app with adaptive practice, mock tests and an AI study coach | Flutter, Firebase, Gemini |
 
 ### Tech stack
 
